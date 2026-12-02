@@ -1,6 +1,8 @@
 # Daily Card Picks
 
-_Updated Mon 30 Nov 2026, 19:23 CET · 30 fixtures scanned · 6 qualify_
+_Updated Wed 02 Dec 2026, 02:13 CET · 33 fixtures scanned · 8 qualify_
 
 | Match | Kickoff | Signal | Line | Bet365 | Unibet | Referee | Games | +3.5% | +4.5% |
 |---|---|---|---|---|---|---|---|---|---|
+
+Skipped (already kicked off): Remo vs Corinthians, Cruzeiro vs Inter Milan, Athletico PR vs São Paulo
