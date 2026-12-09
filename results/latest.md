@@ -1,6 +1,8 @@
 # Daily Card Picks
 
-_Updated Tue 08 Dec 2026, 18:41 CET · 59 fixtures scanned · 9 qualify_
+_Updated Wed 09 Dec 2026, 20:58 CET · 41 fixtures scanned · 4 qualify_
 
 | Match | Kickoff | Signal | Line | Bet365 | Unibet | Referee | Games | +3.5% | +4.5% |
 |---|---|---|---|---|---|---|---|---|---|
+
+Skipped (already kicked off): Omonia Nicosia vs Celtic
