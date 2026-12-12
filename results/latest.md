@@ -1,8 +1,8 @@
 # Daily Card Picks
 
-_Updated Fri 11 Dec 2026, 23:53 CET · 74 fixtures scanned · 16 qualify_
+_Updated Sat 12 Dec 2026, 22:34 CET · 39 fixtures scanned · 10 qualify_
 
 | Match | Kickoff | Signal | Line | Bet365 | Unibet | Referee | Games | +3.5% | +4.5% |
 |---|---|---|---|---|---|---|---|---|---|
 
-Skipped (already kicked off): Falkirk vs Aberdeen, Kilmarnock vs Dundee, Charlton vs Swansea, Wolverhampton vs Millwall, Nice vs Lens, Levante vs CD Alaves, Mantova vs Benevento, Iraklis 1908 FC vs Aris, Rosario Central vs River Plate
+Skipped (already kicked off): Lincoln City vs Norwich, Südtirol vs Verona, Arsenal vs Bournemouth, Hearts vs Motherwell, Lyon vs Marseille, Lazio vs Roma, Napoli vs AC Milan
