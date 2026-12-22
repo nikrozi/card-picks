@@ -1,5 +1,5 @@
 # Daily Card Picks
 
-_Updated Mon 21 Dec 2026, 15:14 CET · 3 fixtures scanned · 0 qualify_
+_Updated Tue 22 Dec 2026, 14:29 CET · 1 fixtures scanned · 0 qualify_
 
 No matches meet the referee criteria today.
