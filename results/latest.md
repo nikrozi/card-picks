@@ -1,6 +1,6 @@
 # Daily Card Picks
 
-_Updated Thu 24 Dec 2026, 14:15 CET · 25 fixtures scanned · 8 qualify_
+_Updated Fri 25 Dec 2026, 14:04 CET · 42 fixtures scanned · 13 qualify_
 
 | Match | Kickoff | Signal | Line | Bet365 | Unibet | Referee | Games | +3.5% | +4.5% |
 |---|---|---|---|---|---|---|---|---|---|
